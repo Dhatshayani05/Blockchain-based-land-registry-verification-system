@@ -194,14 +194,4 @@ The integration of AI-powered verification with Blockchain immutability improves
 - GIS and map-based land visualization
 - Real-time blockchain synchronization
 
----
 
-## Author
-
-Dhatshayani Natarajan
-
----
-
-## License
-
-This project is developed for academic and research purposes.
